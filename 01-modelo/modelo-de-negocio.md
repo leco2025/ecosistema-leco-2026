@@ -26,7 +26,7 @@ Consorcio LECO es el punto único de entrada para empresas que necesitan resolve
 
 ## Líneas de negocio
 
-1. **Infraestructura**: intervención de infraestructura en operación y proyectos de infraestructura (ver [01-infraestructura.md](01-infraestructura.md)).
+1. **Infraestructura**: intervención de infraestructura en operación y proyectos de infraestructura (ver [01-infraestructura.md](../02-infraestructura/infraestructura.md)).
 2. **Abastecimiento**: búsqueda y comparación de proveedores para comprar mejor.
 3. **Desarrollo comercial**: conexión de ofertas con compradores y nuevos mercados.
 4. **Tecnología y representación**: llevar tecnologías y representar empresas ante clientes.

@@ -1,4 +1,4 @@
-# Ecosistema LECO 2026–2027
+# Ecosistema LECO 2027
 
 Repositorio de referencia del modelo de negocio de **Consorcio LECO** (Chile) y de cómo se proyecta hacia 2027.
 
@@ -35,13 +35,16 @@ Consorcio LECO es **ingeniería e infraestructura** y, a la vez, el **punto úni
 
 **Identificar → Validar → Conectar → Estructurar**, definiendo en cada proyecto quién diseña, quién construye y quién opera.
 
-## Contenido del repositorio
+## Cómo leer esta carpeta
 
-| Archivo | Para qué sirve |
-|---|---|
-| [docs/00-modelo-de-negocio.md](docs/00-modelo-de-negocio.md) | El modelo de negocio: qué problema resuelve, quién ejecuta y cómo participa LECO |
-| [docs/01-infraestructura.md](docs/01-infraestructura.md) | Qué significa "infraestructura" en LECO y cómo se comunica |
-| [docs/02-video-2027.md](docs/02-video-2027.md) | Narrativa del video corporativo 2027 (Rev. 05) |
+| Carpeta | Contenido | Estado |
+|---|---|---|
+| [01-modelo/](01-modelo/modelo-de-negocio.md) | Modelo de negocio: problema, cliente, ejecutor, capas y líneas | Borrador Rev. 05 |
+| [02-infraestructura/](02-infraestructura/infraestructura.md) | Qué es infraestructura en LECO, niveles y [plantilla de ficha](02-infraestructura/plantilla-ficha-proyecto.md) | Borrador Rev. 05 |
+| [03-empresas/](03-empresas/leco-ingenieria-2027.md) | [LECO Ingeniería 2027](03-empresas/leco-ingenieria-2027.md) y [LECO Hub Latam](03-empresas/leco-hub-latam.md) | Borrador |
+| [04-comunicacion/](04-comunicacion/video-2027.md) | Narrativa del video corporativo 2027 | Borrador Rev. 05 |
+| 05-sitio-web/ | Instructivo de cambios de leco.cl | Pendiente |
+| [06-gobierno/](06-gobierno/registro-de-decisiones.md) | Registro de decisiones y control de versiones | Vigente |
 
 ## Reglas de publicación
 
