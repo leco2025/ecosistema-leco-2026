@@ -8,4 +8,4 @@
 | Desarrolla ingeniería y proyectos de infraestructura | Caso a caso, con ficha de respaldo |
 | Ejecuta obras junto a empresas especialistas | Sólo con ficha de respaldo |
 
-**Pendiente de definir por Presidencia:** si "LECO Ingeniería 2027" es el nombre de una sociedad o una denominación de etapa; el sitio leco.cl aún dice "LECO Ingeniería".
+**Definido por Presidencia (05-12-2026):** LECO Ingeniería es la sociedad histórica del consorcio, la que tiene el RUT y la trayectoria. "2027" identifica la etapa actual; en contratos y documentos formales se usa la razón social de la sociedad.

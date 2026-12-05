@@ -3,7 +3,7 @@
 | Fecha | Decisión | Estado |
 |---|---|---|
 | 05-12-2026 | Sumar infraestructura y proyectos de infraestructura al relato corporativo (video Rev. 05) | Borrador, pendiente de aprobación de Presidencia |
-| 05-12-2026 | Usar el nombre "LECO Ingeniería 2027" | Aplicado; pendiente definir si es sociedad o denominación de etapa |
+| 05-12-2026 | Usar el nombre "LECO Ingeniería 2027" | Aplicado. LECO Ingeniería es la sociedad histórica (RUT y trayectoria); "2027" identifica la etapa |
 | 05-12-2026 | Denominar el proyecto "Ecosistema LECO 2027" y ordenar la carpeta por temas | Aplicado en rama de revisión |
 | 05-12-2026 | Este repositorio es público: sin clientes, contratos, montos ni negociaciones | Vigente |
 
