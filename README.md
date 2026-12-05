@@ -17,7 +17,7 @@ Consorcio LECO es **ingeniería e infraestructura** y, a la vez, el **punto úni
 
 | Necesidad del cliente | Aporte de LECO | Resultado esperado |
 |---|---|---|
-| Desarrollar infraestructura | Ingeniería y proyectos de infraestructura a través de LECO Ingeniería y especialistas | Proyecto con alcance, roles y responsable definidos |
+| Desarrollar infraestructura | Ingeniería y proyectos de infraestructura a través de LECO Ingeniería 2027 y especialistas | Proyecto con alcance, roles y responsable definidos |
 | Operar mejor | Intervención de infraestructura en operación; ingeniería y tecnología | Continuidad, CAPEX, OPEX e impacto ambiental evaluados |
 | Comprar mejor | Identificar y comparar proveedores: calidad, disponibilidad, plazo y costo | Alternativas evaluables |
 | Vender más | Conectar una oferta con potenciales compradores | Oportunidades calificadas |
@@ -28,7 +28,7 @@ Consorcio LECO es **ingeniería e infraestructura** y, a la vez, el **punto úni
 | Nivel | Qué es | Estado |
 |---|---|---|
 | Ecosistema LECO | Red de empresas, especialistas y aliados que LECO articula | Operando |
-| LECO Ingeniería | Ingeniería, intervención y proyectos de infraestructura | Operando |
+| LECO Ingeniería 2027 | Ingeniería, intervención y proyectos de infraestructura | Operando |
 | LECO Hub Latam | Plataforma para conectar y validar empresas y oportunidades | **En desarrollo** |
 
 ## Cómo trabajamos
@@ -39,6 +39,7 @@ Consorcio LECO es **ingeniería e infraestructura** y, a la vez, el **punto úni
 
 | Archivo | Para qué sirve |
 |---|---|
+| [docs/00-modelo-de-negocio.md](docs/00-modelo-de-negocio.md) | El modelo de negocio: qué problema resuelve, quién ejecuta y cómo participa LECO |
 | [docs/01-infraestructura.md](docs/01-infraestructura.md) | Qué significa "infraestructura" en LECO y cómo se comunica |
 | [docs/02-video-2027.md](docs/02-video-2027.md) | Narrativa del video corporativo 2027 (Rev. 05) |
 
